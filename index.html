@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>News Portal</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">NewsPortal</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarContent"
+        aria-controls="navbarContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+         
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="politicsDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Politics
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="politicsDropdown">
+              <li><a class="dropdown-item" href="https://www.eci.gov.in/">Elections</a></li>
+              <li><a class="dropdown-item" href="https://www.india.gov.in/my-government">Government</a></li>
+              <li><a class="dropdown-item" href="https://www.bbc.com/news/politics">Policies</a></li>
+              <li><a class="dropdown-item" href="https://www.nytimes.com/topic/subject/international-relations">International Relations</a></li>
+            </ul>
+          </li>
+
+         
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="sportsDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Sports
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="sportsDropdown">
+              <li><a class="dropdown-item" href="https://www.bbc.com/sport/football">Football</a></li>
+              <li><a class="dropdown-item" href="https://sportstar.thehindu.com/basketball/">Basketball</a></li>
+              <li><a class="dropdown-item" href="https://www.tennis.com/">Tennis</a></li>
+              <li><a class="dropdown-item" href="https://www.espncricinfo.com/cricket-news">Cricket</a></li>
+            </ul>
+          </li>
+
+         
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="technologyDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Technology
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="technologyDropdown">
+              <li><a class="dropdown-item" href="https://www.thehindu.com/sci-tech/technology/gadgets/">Gadgets</a></li>
+              <li><a class="dropdown-item" href="https://spectrum.ieee.org/topic/robotics/">AI & Robotics</a></li>
+              <li><a class="dropdown-item" href="https://www.cnbc.com/software/">Software</a></li>
+              <li><a class="dropdown-item" href="https://indianstartupnews.com/">Startups</a></li>
+            </ul>
+          </li>
+
+          
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="entertainmentDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Entertainment
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="entertainmentDropdown">
+              <li><a class="dropdown-item" href="https://www.hollywoodreporter.com/c/movies/movie-news/">Movies</a></li>
+              <li><a class="dropdown-item" href="https://www.rollingstone.com/music/music-news/">Music</a></li>
+              <li><a class="dropdown-item" href="https://www.filmibeat.com/television/">TV Shows</a></li>
+              <li><a class="dropdown-item" href="https://www.eonline.com/news">Celebrities</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <form class="d-flex" role="search" onsubmit="event.preventDefault(); alert('Search is not implemented');">
+          <input
+            class="form-control me-2"
+            type="search"
+            placeholder="Search news"
+            aria-label="Search"
+          />
+          <button class="btn btn-light" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
